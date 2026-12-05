@@ -40,6 +40,13 @@
     };
   };
 
+  programs.gh = {
+    enable = true;
+    settings = {
+      git_protocol = "ssh";
+    };
+  };
+
   programs.fish = {
     enable = true;
 
@@ -92,6 +99,8 @@
       # Status
       set-option -g status-position top
       set-option -g status-justify absolute-centre
+      set-option -g status-style "bg=colour235,fg=colour248"
+      set-option -g window-status-current-style "bg=colour238,fg=colour255,bold"
     '';
   };
 
